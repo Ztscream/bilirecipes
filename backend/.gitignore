@@ -1,0 +1,47 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+.env.local
+
+# Database
+*.db
+*.sqlite3
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Distribution
+dist/
+build/
+*.egg-info/
+
+# Crawler scripts (excluded from repo)
+scripts/crawl_bilibili_recipes.py
+scripts/check_subtitle_source.py
+scripts/debug_subtitle.py
+scripts/debug_subtitle2.py
+scripts/debug_subtitle3.py
+scripts/test_bilibili_llm.py
+scripts/test_direct_url.py
+scripts/test_other_video.py
+scripts/test_with_auth.py
+scripts/regenerate_covers.py
+app/services/crawler/
+tests/test_crawler/
